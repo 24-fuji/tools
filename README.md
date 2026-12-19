@@ -5,3 +5,4 @@
 - https://24-fuji.github.io/price-calculator/  
 - https://24-fuji.github.io/drink-soup/  
 - https://24-fuji.github.io/picture-to-tikz/
+- https://24-fuji.github.io/puzzle-auto-solver/#sudoku  
